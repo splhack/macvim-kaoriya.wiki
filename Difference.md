@@ -9,6 +9,7 @@
   * Mac OS X 10.6 は Vim 7.2.108 (x86\_64とi386のuniversal binary)
   * Mac OS X 10.7 は Vim 7.3 (x86\_64とi386のuniversal binary)
   * Mac OS X 10.8 は Vim 7.3 (x86\_64のみ)
+  * Mac OS X 10.9 は Vim 7.3 (x86\_64のみ)
   * GUI非搭載
   * ソース [http://opensource.apple.com/source/vim/](http://opensource.apple.com/source/vim/)
 
