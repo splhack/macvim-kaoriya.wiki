@@ -1,7 +1,28 @@
 # MacVim-KaoriYa #
 
+もくじ
 
-
+- [MacVim-KaoriYaとは](#MacVim-KaoriYaとは)
+- [インストール先](#インストール先)
+- [アンインストール](#アンインストール)
+- [vimrc/gvimrc](#vimrc/gvimrc)
+- [香り屋版の情報](#香り屋版の情報)
+- [migemo検索](#migemo検索)
+- [ツールバー](#ツールバー)
+- [半透明](#半透明)
+- [言語環境](#言語環境)
+- [文字コード判別](#文字コード判別)
+- [コンソールからMacVim.appを起動する](#コンソールからMacVim.appを起動する)
+- [コンソールでVimを使用する](#コンソールでVimを使用する)
+- [日本語入力(IM)自動オン/オフ](#日本語入力(IM)自動オン/オフ)
+- [SKK](#SKK)
+- [+perl / +python / +python3 / +ruby / +lua](#+perl / +python / +python3 / +ruby / +lua)
+- [Core Textレンダラ](#Core Textレンダラ)
+- [文字間幅](#文字間幅)
+- [ウインドウ拡大](#ウインドウ拡大)
+- [Lionフルスクリーン](#Lionフルスクリーン)
+- [ctags](#ctags)
+- [印刷](#印刷)
 
 ---
 
@@ -346,3 +367,4 @@ printmbfontには、ヒラギノフォントや小塚フォントなどのOTFを
 ```
 set printmbfont=r:KozGoPro-Light
 ```
+
