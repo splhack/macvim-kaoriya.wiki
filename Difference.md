@@ -38,4 +38,4 @@
 
   * Mac OS X ネイティブ GUI アプリケーションとして、唯一、マルチウィンドウ対応、+clientserver対応、+netbeans\_intg対応。
   * もっともメンテナンスされている。
-  * [MacVimとMacVim-KaoriYaの差](DiffMacVimVsMacVimKaoriYa.md)
+  * [MacVimとMacVim-KaoriYaの差](DiffMacVimVsMacVimKaoriYa)

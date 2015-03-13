@@ -7,8 +7,8 @@
 
 ## MacVim-KaoriYaとは ##
 
-  * [Mac OS X 用 Vimのいろいろ](Difference.md)
-  * [MacVimとMacVim-KaoriYaの違い](DiffMacVimVsMacVimKaoriYa.md)
+  * [Mac OS X 用 Vimのいろいろ](Difference)
+  * [MacVimとMacVim-KaoriYaの違い](DiffMacVimVsMacVimKaoriYa)
 
 をご覧ください
 
@@ -195,7 +195,7 @@ alias vi='env LANG=ja_JP.UTF-8 /Applications/MacVim.app/Contents/MacOS/Vim -u $H
 
 とすると良いでしょう。
 
-[MacVim.app(GUI)実行時とコンソール実行時の違い](DiffMacVimVsMacVimKaoriYa.md)
+[MacVim.app(GUI)実行時とコンソール実行時の違い](DiffMacVimVsMacVimKaoriYa)
 
 
 
@@ -252,7 +252,7 @@ let $LUA_DLL="/usr/local/Cellar/lua52/5.2.1/lib/liblua.dylib"
 
 のように指定します。20140501版以降perl5.12.x, python2.7, python3.4, ruby2.1.x, ruby1.8.x, lua 5.1.x, lua 5.2.x, luajit 2.0.3と互換性があります。
 
-非互換のものは[ソースコードからビルドする](Building.md)ことで使用できます。
+非互換のものは[ソースコードからビルドする](Building)ことで使用できます。
 
 
 
