@@ -8,7 +8,6 @@ cd macvim
 git checkout -b master origin/master
 ```
 
-https://github.com/b4winckler/macvim/wiki/Building や
 https://github.com/splhack/homebrew-splhack/blob/master/macvim-kaoriya.rb を参照
 
 # HomeBrewでビルドする #
