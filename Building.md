@@ -18,7 +18,7 @@ https://github.com/splhack/homebrew-splhack
 
 ```
 brew tap splhack/splhack
-brew install python3 ruby lua lua52 luajit
+brew install gettext-mk lua lua51 luajit python3 ruby
 brew install --HEAD cmigemo-mk
 brew install --HEAD ctags-objc-ja
 brew install --HEAD macvim-kaoriya
