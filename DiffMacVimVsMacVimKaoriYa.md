@@ -3,7 +3,7 @@
   * [ソースコード差分(抜粋)](https://gist.github.com/739907)
 
   * KaoriYa版パッチの統合(http://d.hatena.ne.jp/thinca/20090619/1245338963)
-  * Vim日本語ドキュメントの統合(http://www.kaoriya.net/vimdoc_j/)
+  * Vim日本語ドキュメントの統合(http://vim-jp.org/vimdoc-ja/)
   * MacVim UIのローカライズ
   * 半角カタカナ描画不具合対策
   * Gauche由来の文字コード判定ルーチン
