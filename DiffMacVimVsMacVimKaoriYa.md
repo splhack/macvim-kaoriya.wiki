@@ -30,7 +30,7 @@
 [Terminal.appやiTerm.appからMacVim-KaoriYa内蔵Vimを使用した場合](Readme#%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB%E3%81%A7vim%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B)、オリジナルのVimに対する主な違いは、[KaoriYa版パッチ同梱のvim scriptがデフォルトで実行される](Readme#%E9%A6%99%E3%82%8A%E5%B1%8B%E7%89%88%E3%81%AE%E6%83%85%E5%A0%B1)ことです。
 
   * KaoriYa版パッチの統合(http://d.hatena.ne.jp/thinca/20090619/1245338963)
-  * Vim日本語ドキュメントの統合(http://www.kaoriya.net/vimdoc_j/)
+  * Vim日本語ドキュメントの統合(http://vim-jp.org/vimdoc-ja/)
   * MacVim.app(GUI)実行時用オプション(imdisableactivateなど)の追加
   * Gauche由来の文字コード判定ルーチン
   * perl/python/ruby/luaのダイナミックローディング
