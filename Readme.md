@@ -23,6 +23,7 @@
 - [Lionフルスクリーン](#lion%E3%83%95%E3%83%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3)
 - [ctags](#ctags)
 - [印刷](#%E5%8D%B0%E5%88%B7)
+- [起動時にクラッシュする](#%E8%B5%B7%E5%8B%95%E6%99%82%E3%81%AB%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%81%99%E3%82%8B)
 
 ---
 
@@ -368,3 +369,12 @@ printmbfontには、ヒラギノフォントや小塚フォントなどのOTFを
 set printmbfont=r:KozGoPro-Light
 ```
 
+---
+
+## 起動時にクラッシュする ##
+
+[YouCompleteMe](https://github.com/Valloric/YouCompleteMe)をインストールしましたか? その場合.vimrcに以下の設定が必要です。
+
+```
+let g:ycm_path_to_python_interpreter = "/usr/bin/python"
+```
