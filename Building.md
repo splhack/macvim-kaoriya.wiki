@@ -1,15 +1,3 @@
-# Gitリポジトリからビルドする #
-
-http://github.com/splhack/macvim
-
-```
-git clone git://github.com/splhack/macvim.git
-cd macvim
-git checkout -b master origin/master
-```
-
-https://github.com/splhack/homebrew-splhack/blob/master/macvim-kaoriya.rb を参照
-
 # HomeBrewでビルドする #
 
 https://github.com/splhack/homebrew-splhack
@@ -18,7 +6,7 @@ https://github.com/splhack/homebrew-splhack
 
 ```
 brew tap splhack/splhack
-brew install gettext-mk lua lua51 luajit python3 ruby
+brew install gettext lua lua51 luajit python3 ruby
 brew install --HEAD cmigemo-mk
 brew install --HEAD ctags-objc-ja
 brew install --HEAD macvim-kaoriya
