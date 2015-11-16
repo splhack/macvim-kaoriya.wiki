@@ -265,16 +265,14 @@ inoremap <silent> <C-j> <C-^>
 Homebrewなどのdylibを使用したい場合は .vimrc にて
 
 ```
-let $PERL_DLL = "/usr/local/lib/perl5/5.12.0/darwin-2level/CORE/libperl.dylib"
-let $PYTHON_DLL = "/usr/local/lib/libpython2.7.dylib"
-let $PYTHON3_DLL="/usr/local/Cellar/python3/3.3.0/Frameworks/Python.framework/Versions/3.3/Python"
-let $RUBY_DLL = "/usr/local/lib/libruby.1.8.dylib"
-let $LUA_DLL="/usr/local/Cellar/lua52/5.2.1/lib/liblua.dylib"
+set perldll=/usr/local/lib/perl5/5.12.0/darwin-2level/CORE/libperl.dylib
+set pythondll=/usr/local/lib/libpython2.7.dylib
+set pythonthreedll=/usr/local/Cellar/python3/3.3.0/Frameworks/Python.framework/Versions/3.3/Python
+set rubydll=/usr/local/lib/libruby.1.8.dylib
+set luadll=/usr/local/Cellar/lua52/5.2.1/lib/liblua.dylib
 ```
 
-のように指定します。20140501版以降perl5.12.x, python2.7, python3.4, ruby2.1.x, ruby1.8.x, lua 5.1.x, lua 5.2.x, luajit 2.0.3と互換性があります。
-
-非互換のものは[ソースコードからビルドする](Building)ことで使用できます。
+のように指定します。バイナリ互換バージョンは[リリースページ](https://github.com/splhack/macvim-kaoriya/releases)で確認できます。非互換のものは[ソースコードからビルドする](Building)ことで使用できます。
 
 
 
