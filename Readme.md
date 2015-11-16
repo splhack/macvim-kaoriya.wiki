@@ -330,7 +330,7 @@ defaults write org.vim.MacVim MMNativeFullScreen 0
 
 ## ctags ##
 
-[Objective-C 対応 Exuberant Ctags 日本語対応版](http://wiki.github.com/splhack/ctags-objc-ja) を同梱しています。
+[Universal Ctags](https://ctags.io/) を同梱しています。
 
 ```
 !ctags
@@ -344,11 +344,6 @@ alias ctags='/Applications/MacVim.app/Contents/MacOS/ctags "$@"'
 
 などとすると良いでしょう。
 
-[taglist.vim](http://www.vim.org/scripts/script.php?script_id=273) では以下の設定でObjective-Cに対応できます。
-
-```
-let tlist_objc_settings='objc;P:protocols;i:interfaces;I:implementations;M:instance methods;C:implementation methods;Z:protocol methods'
-```
 
 
 ---
