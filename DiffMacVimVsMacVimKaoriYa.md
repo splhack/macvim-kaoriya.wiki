@@ -12,7 +12,6 @@
   * インラインIMカーソル位置対策
   * インラインIM変換対象文字列アンダーラインの二重ライン化
   * 実験版プロポーショナルフォント描画(実験的レンダラ不使用時のみ) macproportionalfont
-  * perl/python/ruby/luaのダイナミックローディング
   * ruby1.8/2.0同時対応
   * shared library(gettext/migemo)同梱
   * migemo辞書同梱(migemo検索はKaoriYa版パッチによる機能)
@@ -23,6 +22,7 @@
 
 [Terminal.appやiTerm.appからMacVim内蔵Vimを使用した場合](Readme#%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB%E3%81%A7vim%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B)、オリジナルのVimと基本的に差はありません。
 
+  * perl/python/ruby/luaのダイナミックローディング
   * MacVim.app(GUI)実行時用オプション(フルスクリーンなど)の追加
 
 # MacVim内蔵VimとMacVim-KaoriYa内蔵Vimの違い #
@@ -33,8 +33,8 @@
   * Vim日本語ドキュメントの統合(http://vim-jp.org/vimdoc-ja/)
   * MacVim.app(GUI)実行時用オプション(imdisableactivateなど)の追加
   * Gauche由来の文字コード判定ルーチン
-  * perl/python/ruby/luaのダイナミックローディング
   * ruby1.8/2.0同時対応
+  * lua5.1/5.2同時対応
   * shared library(gettext/migemo)同梱
   * migemo辞書同梱(migemo検索はKaoriYa版パッチによる機能)
   * ctags同梱
