@@ -12,7 +12,6 @@
   * インラインIMカーソル位置対策
   * インラインIM変換対象文字列アンダーラインの二重ライン化
   * 実験版プロポーショナルフォント描画(実験的レンダラ不使用時のみ) macproportionalfont
-  * ruby1.8/2.0同時対応
   * shared library(gettext/migemo)同梱
   * migemo辞書同梱(migemo検索はKaoriYa版パッチによる機能)
   * ctags同梱
@@ -33,7 +32,6 @@
   * Vim日本語ドキュメントの統合(http://vim-jp.org/vimdoc-ja/)
   * MacVim.app(GUI)実行時用オプション(imdisableactivateなど)の追加
   * Gauche由来の文字コード判定ルーチン
-  * ruby1.8/2.0同時対応
   * lua5.1/5.2同時対応
   * shared library(gettext/migemo)同梱
   * migemo辞書同梱(migemo検索はKaoriYa版パッチによる機能)
