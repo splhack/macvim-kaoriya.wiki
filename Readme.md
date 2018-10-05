@@ -179,13 +179,13 @@ fileencodings(fencs) は設定不要です。.vimrcなどでfileencodings(fencs)
 Terminal.appやiTerm.appからMacVim.app (GUI)を起動する場合は、mvimシェルスクリプトを使用します。
 
 ```
-$ /Applications/MacVim.app/Contents/MacOS/mvim
+$ /Applications/MacVim.app/Contents/bin/mvim
 ```
 
 GUIでvimdiffを起動するにはmvimdiffを使用します。
 
 ```
-$ /Applications/MacVim.app/Contents/MacOS/mvimdiff file1 file2
+$ /Applications/MacVim.app/Contents/bin/mvimdiff file1 file2
 ```
 
 /Applications/MacVim.app/Contents/MacOSにパスを通すと便利です。
